@@ -1,0 +1,26 @@
+.linear {
+    height: 200px;
+    padding: 50px;
+    background-color: rgb(228, 174, 26);
+}
+
+.linear_gradient {
+    height: 200px;
+    padding: 50px;
+    background: linear-gradient(to right, #0baaee, #e5eeee, orange);
+    margin: 40px;
+}
+.radial{
+    height: 200px;
+    width: 200px;
+    padding: 50px;
+    background: radial-gradient(circle, #0baaee, #e5eeee, orange,green, yellow);
+    margin: 40px;
+    border-radius: 50%;
+}
+.conic{
+    height: 200px;
+    padding: 50px;
+    background: conic-gradient(from 90deg, #0baaee, #e5eeee, orange, green, yellow   );
+    margin: 40px;
+}

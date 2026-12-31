@@ -1,0 +1,56 @@
+h3{ 
+    color: blueviolet;
+    background-color:bisque;
+    font-size: 40px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    }
+.p{
+    color: red;
+    background-color:darkolivegreen;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    }
+.A{
+    color: blue;
+    background-color: aqua;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    }
+.B{
+    color: blueviolet;
+    background-color: bisque;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    }
+.C{
+    color: chocolate;
+    background-color: black;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    }
+#A1{
+    color: rgb(255, 102, 0);
+    background-color: rgb(55, 0, 255);
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    }
+#B1{
+    color: rgb(226, 43, 211);
+    background-color: rgb(2, 44, 51);
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    }
+#C1{
+    color: rgb(30, 210, 48);
+    background-color: rgb(247, 10, 10);
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    }

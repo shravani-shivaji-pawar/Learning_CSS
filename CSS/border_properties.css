@@ -1,0 +1,32 @@
+.b_prop1{
+    border: 5px solid black;
+}
+.b_prop2{
+    border: 5px dotted rgb(200, 7, 7);
+}
+.b_prop3{
+    border: 5px dashed rgb(43, 220, 16);
+}
+.b_prop4{
+    border: 5px double rgb(0, 0, 0);
+}
+.b_prop5{
+    border: 5px groove rgb(205, 17, 193);
+}
+.b_prop6{
+    border: 15px inset rgb(120, 209, 11);
+}
+.b_prop7{
+    border: 15px outset rgb(17, 141, 230);
+}
+.b_prop{
+    width: 500px;
+    border: 20px solid rgb(8, 188, 215);
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    /* instead these you can simple use these border-radius: 20px 100px 20px 100px; */
+    border : 10px solid rgb(8, 188, 215);
+    border-color: rgb(8, 188, 215) rgb(8, 188, 215) rgb(8, 188, 215) rgb(8, 215, 60);
+}

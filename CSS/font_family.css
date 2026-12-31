@@ -1,0 +1,48 @@
+.f_family{
+    font-family:cursive;
+    color:blue;
+    line_height : 26px;
+    font-size: 20px;
+    font-style: italic;
+    font-weight:600;
+}
+.f_family1{
+    font-family:monospace;
+    color:red;
+    line_height : 26px;
+    font-size: 20px;
+    font-style: italic;
+    font-weight:600;
+}
+.f_family2{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:green;
+    line_height : 50px;
+    font-size: 20px;
+    font-style: italic;
+    font-weight:600;
+}       
+.f_family3{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+    line_height : 26px;
+    color:rgb(255, 102, 0);
+    font-size: 20px;
+    font-style: italic;
+    font-weight:600;
+}
+.f_family4{
+    font-family:serif;
+    color:purple;
+    line_height : 26px;
+    font-size: 20px;
+    font-style: italic;
+    font-weight:600;
+}
+.f_family5{
+    font-family:system-ui;
+    color:orange;
+    line_height : 26px;
+    font-size: 20px;
+    font-style: italic;
+    font-weight:600;
+}

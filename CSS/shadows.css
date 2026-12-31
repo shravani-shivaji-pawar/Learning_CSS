@@ -1,0 +1,9 @@
+.b_shadow{
+    width: 1000px;
+    box-shadow: 5px 5px 5px rgba(194, 4, 4, 0.3);
+}
+
+.d_shadow{
+    width: 500px;
+    filter: drop-shadow(10px 10px 1px rgba(21, 5, 203, 0.3));
+}
