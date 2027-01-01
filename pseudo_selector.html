@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudo class</title>
+    <link rel="stylesheet" href="CSS/pseudo.css">
+    <style>
+        ul{
+            list-style-type: none;
+            padding: 10px;
+            margin: 10px;
+            font-weight: 500;
+        }
+        li{
+            padding: 10px;
+            margin: 10px;
+            background-color: #f9f9f9;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        li:nth-child(odd){
+                background-color: #0dd4ee;
+            }
+        li:nth-child(even){
+                background-color: #e20951;
+            }
+        li:nth-child(5){
+                background-color: #d40606;
+        }
+        p::first-letter{
+            font-size: 2em;
+            color: #ff5733;
+            font-weight: bold;
+        }
+        ::selection{
+            background-color: #f02ebc;
+            
+        }
+        p::before{
+            content: "Before Text: ";
+            color: #ff5733;
+            font-weight: bold;
+        }
+        p::after{
+            content: " :After Text";
+            color: #ff5733;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+        <li>Item 4</li>
+        <li>Item 5</li>
+        <li>Item 6</li>
+        <li>Item 7</li>
+        <li>Item 8</li>
+    </ul>
+    <h2 class="pseudo1">Pseudo Class Example HOVER</h2>
+    <p class="pseudo2">Hover over this text to see the effect of the pseudo-class.</p>
+    <h2 class="pseudo_active">Another Pseudo Class ACTIVE Example</h2>
+
+    <input type="text" class="input_focus"/>
+    <h3> Welcome 2027 </h3>
+
+    <a class="visited_ex" href="https://www.wikipedia.org/">Wikipedia Click Me</a>
+</body>
+</html>

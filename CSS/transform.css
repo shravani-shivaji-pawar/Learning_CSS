@@ -1,0 +1,49 @@
+.container {
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin: 50px auto;
+ 
+}
+.tbox{
+    background-color: rgb(8, 187, 231);
+    border: 2px solid rgb(234, 8, 8);
+    border-radius: 10px;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    height: 200px;
+    width: 200px;
+    padding: 20px;
+    color: rgb(232, 22, 183);
+    transition: transform 5s ease-in;
+
+}
+.tbox1:hover{
+    transform: translateX(100px);
+    background-color: rgb(13, 180, 221);
+}
+.tbox2:hover{
+    transform: translateY(100px);
+    background-color: rgb(13, 180, 221);
+}
+.tbox3:hover{
+    transform: translate(100px, 100px);
+    background-color: rgb(13, 180, 221);
+}
+.tbox4:hover{
+    transform: rotate(45deg);
+    background-color: rgb(13, 180, 221);
+}
+.tbox5:hover{
+    transform: skewX(20deg);
+    background-color: rgb(13, 180, 221);
+}
+.tbox6:hover{
+    transform: scale(-2);
+    background-color: rgb(13, 180, 221);    
+}
